@@ -1,10 +1,7 @@
 import streamlit as st
 import joblib
-
 import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
 
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder, StandardScaler, OneHotEncoder
@@ -60,4 +57,5 @@ if st.button("Prediksi Sekarang"):
     if prediction[0] == 1:
         st.error(f"⚠️ Prediksi: **DELAY** (Kemungkinan: {probability[0][1]:.2%})")
     else:
+
         st.success(f"✅ Prediksi: **ON TIME** (Kemungkinan: {probability[0][0]:.2%})")
